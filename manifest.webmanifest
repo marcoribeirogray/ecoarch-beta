@@ -1,0 +1,16 @@
+{
+  "name": "EcoArch — análise bioclimática",
+  "short_name": "EcoArch",
+  "description": "Análise bioclimática e eficiência passiva de projetos de arquitetura.",
+  "lang": "pt-BR",
+  "start_url": "./projetos/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e3ebe8",
+  "theme_color": "#1d5b6f",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
